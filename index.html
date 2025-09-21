@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self Order Resto</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>🍽️ Self Order Resto</h1>
+    <div class="actions">
+      <input type="text" id="search" placeholder="Cari menu...">
+      <button id="cartBtn"><i class="fas fa-shopping-cart"></i> (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <nav id="categoryTabs">
+    <button data-cat="all" class="active">Semua</button>
+    <button data-cat="makanan">Makanan</button>
+    <button data-cat="cemilan">Cemilan</button>
+    <button data-cat="minuman">Minuman</button>
+  </nav>
+
+  <main id="menuList"></main>
+
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Keranjang</h2>
+      <div id="cartItems"></div>
+      <div class="total">Total: Rp<span id="cartTotal">0</span></div>
+      <textarea id="orderNote" placeholder="Catatan untuk pesanan..."></textarea>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
